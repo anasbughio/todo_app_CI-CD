@@ -1,7 +1,5 @@
 # common
 node_modules/
-.env
-.env.*
 *.log
 .DS_Store
 coverage/
@@ -22,3 +20,7 @@ Backend/node_modules/
 Backend/.env
 Backend/.env.*
 Backend/dist/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
